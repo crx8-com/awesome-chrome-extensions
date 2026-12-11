@@ -4,6 +4,10 @@ A curated, actively maintained list of awesome **free and open-source** extensio
 
 Looking for more? Browse **3,300+ extensions**, rankings, and browser tools on **[CRX8.com](https://crx8.com)**.
 
+Also using Firefox or Safari? Check out our sister lists:
+- **[Awesome Firefox Extensions](https://github.com/crx8-com/awesome-firefox-extensions)**
+- **[Awesome Safari Extensions](https://github.com/crx8-com/awesome-safari-extensions)** (powered by [SafariExt.com](https://safariext.com))
+
 > **Developers:** Built a great Chrome or Edge extension? [Open a Pull Request](CONTRIBUTING.md) to get listed here and indexed on CRX8.com!
 
 ## Contents
