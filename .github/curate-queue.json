@@ -1,0 +1,62 @@
+[
+  {
+    "category": "Video & Media",
+    "name": "Improve YouTube!",
+    "line": "- **[Improve YouTube!](https://github.com/code-charity/youtube)** - Open-source YouTube customization extension with theater mode, player controls, and distraction hiding. ([Source](https://github.com/code-charity/youtube))"
+  },
+  {
+    "category": "Privacy & Security",
+    "name": "Cookie AutoDelete",
+    "line": "- **[Cookie AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete)** - Automatically deletes unused cookies when tabs close while keeping whitelisted sites signed in. ([Source](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete))"
+  },
+  {
+    "category": "Developer Tools",
+    "name": "JSON Formatter",
+    "line": "- **[JSON Formatter](https://github.com/callumlocke/json-formatter)** - Open-source extension that formats raw JSON responses into clean collapsible trees. ([Source](https://github.com/callumlocke/json-formatter))"
+  },
+  {
+    "category": "Productivity & Tabs",
+    "name": "Redirector",
+    "line": "- **[Redirector](https://github.com/einaregilsson/Redirector)** - Automatically redirect URLs based on custom wildcard or regular expression rules. ([Source](https://github.com/einaregilsson/Redirector))"
+  },
+  {
+    "category": "Privacy & Security",
+    "name": "LibRedirect",
+    "line": "- **[LibRedirect](https://github.com/libredirect/browser_extension)** - Open-source extension that redirects popular sites to privacy-friendly alternative frontends. ([Source](https://github.com/libredirect/browser_extension))"
+  },
+  {
+    "category": "Video & Media",
+    "name": "Picture-in-Picture Extension",
+    "line": "- **[Picture-in-Picture Extension](https://github.com/GoogleChromeLabs/picture-in-picture-chrome-extension)** - Official Google open-source extension to watch HTML5 videos in a floating window. ([Source](https://github.com/GoogleChromeLabs/picture-in-picture-chrome-extension))"
+  },
+  {
+    "category": "Productivity & Tabs",
+    "name": "Linkclump",
+    "line": "- **[Linkclump](https://github.com/benblack86/linkclump)** - Open, copy, or bookmark multiple links at once by dragging a selection box. ([Source](https://github.com/benblack86/linkclump))"
+  },
+  {
+    "category": "Developer Tools",
+    "name": "ModHeader",
+    "line": "- **[ModHeader](https://modheader.com/)** - Modify HTTP request and response headers directly in Chrome and Edge for API debugging."
+  },
+  {
+    "category": "Privacy & Security",
+    "name": "LocalCDN",
+    "line": "- **[LocalCDN](https://codeberg.org/nobody/LocalCDN)** - Emulates remote frameworks locally to prevent CDN tracking and speed up page loads. ([Source](https://codeberg.org/nobody/LocalCDN))"
+  },
+  {
+    "category": "Productivity & Tabs",
+    "name": "Raindrop.io",
+    "line": "- **[Raindrop.io](https://raindrop.io/)** - Cross-platform visual bookmark manager and web clipper with folders and tags."
+  },
+  {
+    "category": "Video & Media",
+    "name": "Substital",
+    "line": "- **[Substital](https://substital.com/)** - Add custom SRT or VTT subtitles to almost any HTML5 video player on the web."
+  },
+  {
+    "category": "Developer Tools",
+    "name": "Web Developer",
+    "line": "- **[Web Developer](https://chrispederick.com/work/web-developer/)** - Classic developer toolbar for inspecting CSS, forms, images, and responsive layouts."
+  }
+]
