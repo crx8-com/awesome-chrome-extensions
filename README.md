@@ -29,6 +29,7 @@ Also using Firefox or Safari? Check out our sister lists:
 - **[DeArrow](https://dearrow.ajay.app/)** - Crowdsourced better titles and thumbnails on YouTube to reduce clickbait. ([Source](https://github.com/ajayyy/DeArrow))
 - **[Return YouTube Dislike](https://returnyoutubedislike.com/)** - Restores dislike counts on YouTube videos using archived and community data. ([Source](https://github.com/Anarios/return-youtube-dislike))
 - **[SponsorBlock](https://sponsor.ajay.app/)** - Crowdsourced open-source extension to skip sponsor segments, intros, outros, and reminders in YouTube videos. ([Source](https://github.com/ajayyy/SponsorBlock))
+- **[TransposeAny](https://www.transposeany.com)** - Free (closed-source) extension for learning songs on YouTube, Instagram Reels and the Spotify web player: change key, slow down, live chords and loops that land on the beat. ([Chrome](https://chromewebstore.google.com/detail/kflcnmmlinpcnfklgmblgkhddfhkjmba))
 - **[Video Speed Controller](https://github.com/igrigorik/videospeed)** - Classic open-source HTML5 video playback speed shortcuts. ([Source](https://github.com/igrigorik/videospeed))
 
 ## Social & Media Archiving
