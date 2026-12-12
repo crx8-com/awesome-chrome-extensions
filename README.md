@@ -30,6 +30,7 @@ Also using Firefox or Safari? Check out our sister lists:
 - **[Return YouTube Dislike](https://returnyoutubedislike.com/)** - Restores dislike counts on YouTube videos using archived and community data. ([Source](https://github.com/Anarios/return-youtube-dislike))
 - **[SponsorBlock](https://sponsor.ajay.app/)** - Crowdsourced open-source extension to skip sponsor segments, intros, outros, and reminders in YouTube videos. ([Source](https://github.com/ajayyy/SponsorBlock))
 - **[Video Speed Controller](https://github.com/igrigorik/videospeed)** - Classic open-source HTML5 video playback speed shortcuts. ([Source](https://github.com/igrigorik/videospeed))
+- **[YapCam Floating Teleprompter](https://yapcam.cc/extension)** - Free, open-source floating teleprompter that sits under your webcam on any tab (Meet, Zoom, YouTube Studio, Loom) and scrolls with your voice or at a fixed speed; scripts stay in local storage. ([Edge](https://microsoftedge.microsoft.com/addons/detail/kkjmeinplhmikledijgillgaoffeefap), [Source](https://github.com/founden-bot/yapcam-floating-teleprompter))
 
 ## Social & Media Archiving
 
