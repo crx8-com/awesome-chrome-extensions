@@ -55,6 +55,7 @@ Also using Firefox or Safari? Check out our sister lists:
 
 ## Productivity & Tabs
 
+- **[ConvoExport](https://alapha888.github.io/muse-plugins/convo-export.html)** - Exports a single ChatGPT or Claude conversation to Markdown, Word, or PDF locally in the browser, with no account and no upload; freemium (3 free exports/day, Pro is a one-time ¥19.9). ([Edge](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle))
 - **[Dark Reader](https://darkreader.org/)** - Open-source dark mode for every website with brightness, contrast, and per-site controls. ([Source](https://github.com/darkreader/darkreader))
 - **[Obsidian Web Clipper](https://obsidian.md/clipper)** - Official open-source web clipper to highlight and save articles as Markdown directly into Obsidian. ([Source](https://github.com/obsidianmd/obsidian-clipper))
 - **[SingleFile](https://github.com/gildas-lormeau/SingleFile)** - Saves a complete web page (with images, CSS, and fonts) into a single self-contained HTML file. ([Source](https://github.com/gildas-lormeau/SingleFile))
