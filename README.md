@@ -60,6 +60,7 @@ Also using Firefox or Safari? Check out our sister lists:
 - **[SingleFile](https://github.com/gildas-lormeau/SingleFile)** - Saves a complete web page (with images, CSS, and fonts) into a single self-contained HTML file. ([Source](https://github.com/gildas-lormeau/SingleFile))
 - **[Surfingkeys](https://github.com/brookhong/Surfingkeys)** - Expand your browser with keyboard shortcuts and custom JavaScript mappings. ([Source](https://github.com/brookhong/Surfingkeys))
 - **[Tabliss](https://tabliss.io/)** - Lightweight, customizable, privacy-friendly New Tab page. ([Source](https://github.com/joelshepherd/tabliss))
+- **[TelaCap](https://telacap.chuyi.ai/)** - Chrome and Edge extension that shows each meeting caption together with its translation in meetings joined in a browser, with transcript export as SRT or TXT (freemium). ([Chrome](https://chromewebstore.google.com/detail/ajamhobgjcnjlnhcdjoniebbdkfhajoh) | [Edge](https://microsoftedge.microsoft.com/addons/detail/djeokobmedhanmfpjnimakjckmljfhmb))
 - **[uBlacklist](https://iorate.github.io/ublacklist/)** - Blocks unwanted spam or low-quality sites from appearing in Google and other search results. ([Source](https://github.com/iorate/ublacklist))
 - **[Vimium](https://vimium.github.io/)** - The hacker's browser: Vim-style keyboard navigation for Chrome and Edge. ([Source](https://github.com/philc/vimium))
 
