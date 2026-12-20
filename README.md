@@ -61,6 +61,7 @@ Also using Firefox or Safari? Check out our sister lists:
 - **[Surfingkeys](https://github.com/brookhong/Surfingkeys)** - Expand your browser with keyboard shortcuts and custom JavaScript mappings. ([Source](https://github.com/brookhong/Surfingkeys))
 - **[Tabliss](https://tabliss.io/)** - Lightweight, customizable, privacy-friendly New Tab page. ([Source](https://github.com/joelshepherd/tabliss))
 - **[uBlacklist](https://iorate.github.io/ublacklist/)** - Blocks unwanted spam or low-quality sites from appearing in Google and other search results. ([Source](https://github.com/iorate/ublacklist))
+- **[Visual Timer for Google Slides](https://visualtimer.org/google-slides-timer/)** - Free (closed-source) Chrome extension that adds an on-slide countdown timer inside Google Slides presentations and workshops. ([Chrome](https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc))
 - **[Vimium](https://vimium.github.io/)** - The hacker's browser: Vim-style keyboard navigation for Chrome and Edge. ([Source](https://github.com/philc/vimium))
 
 ## Developer Tools
