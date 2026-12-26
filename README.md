@@ -56,6 +56,7 @@ Also using Firefox or Safari? Check out our sister lists:
 
 ## Productivity & Tabs
 
+- **[Blackify](https://itspsr.github.io/blackify/)** - Free open-source AMOLED black dark mode with ten themes and per-site or per-tab colors; no account or tracking, manual install public beta. ([Source](https://github.com/itspsr/blackify))
 - **[Dark Reader](https://darkreader.org/)** - Open-source dark mode for every website with brightness, contrast, and per-site controls. ([Source](https://github.com/darkreader/darkreader))
 - **[Obsidian Web Clipper](https://obsidian.md/clipper)** - Official open-source web clipper to highlight and save articles as Markdown directly into Obsidian. ([Source](https://github.com/obsidianmd/obsidian-clipper))
 - **[SingleFile](https://github.com/gildas-lormeau/SingleFile)** - Saves a complete web page (with images, CSS, and fonts) into a single self-contained HTML file. ([Source](https://github.com/gildas-lormeau/SingleFile))
