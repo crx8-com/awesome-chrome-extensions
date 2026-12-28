@@ -1,10 +1,5 @@
 [
   {
-    "category": "Developer Tools",
-    "name": "JSON Formatter",
-    "line": "- **[JSON Formatter](https://github.com/callumlocke/json-formatter)** - Open-source extension that formats raw JSON responses into clean collapsible trees. ([Source](https://github.com/callumlocke/json-formatter))"
-  },
-  {
     "category": "Productivity & Tabs",
     "name": "Redirector",
     "line": "- **[Redirector](https://github.com/einaregilsson/Redirector)** - Automatically redirect URLs based on custom wildcard or regular expression rules. ([Source](https://github.com/einaregilsson/Redirector))"

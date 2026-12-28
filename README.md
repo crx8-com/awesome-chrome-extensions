@@ -68,6 +68,7 @@ Also using Firefox or Safari? Check out our sister lists:
 
 - **[Chrome Extension Source Viewer](https://github.com/Rob--W/crxviewer)** - View and inspect the source code of any Chrome, Edge, or Firefox extension right in your browser. ([Source](https://github.com/Rob--W/crxviewer))
 - **[Fake Filler](https://github.com/FakeFiller/fake-filler-extension)** - Fills all form inputs on a page with realistic dummy data in one click for QA testing.
+- **[JSON Formatter](https://github.com/callumlocke/json-formatter)** - Open-source extension that formats raw JSON responses into clean collapsible trees. ([Source](https://github.com/callumlocke/json-formatter))
 - **[Octotree](https://www.octotree.io/)** - IDE-like file tree sidebar for navigating GitHub repositories faster.
 - **[React Developer Tools](https://react.dev/learn/react-developer-tools)** - Inspect React component hierarchies, props, and hooks inside DevTools. ([Source](https://github.com/facebook/react))
 - **[Stylus](https://add0n.com/stylus.html)** - Open-source userstyles manager to customize CSS on any website. ([Source](https://github.com/openstyles/stylus))
