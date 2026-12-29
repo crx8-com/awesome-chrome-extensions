@@ -66,6 +66,7 @@ Also using Firefox or Safari? Check out our sister lists:
 
 ## Developer Tools
 
+- **[All API Hub](https://all-api-hub.qixing1217.top/en/)** - Open-source browser extension for managing AI API accounts and keys, comparing model prices, testing endpoints, and exporting settings to developer clients. ([Chrome](https://chromewebstore.google.com/detail/lapnciffpekdengooeolaienkeoilfeo) | [Edge](https://microsoftedge.microsoft.com/addons/detail/pcokpjaffghgipcgjhapgdpeddlhblaa) | [Source](https://github.com/qixing-jk/all-api-hub))
 - **[Chrome Extension Source Viewer](https://github.com/Rob--W/crxviewer)** - View and inspect the source code of any Chrome, Edge, or Firefox extension right in your browser. ([Source](https://github.com/Rob--W/crxviewer))
 - **[Fake Filler](https://github.com/FakeFiller/fake-filler-extension)** - Fills all form inputs on a page with realistic dummy data in one click for QA testing.
 - **[JSON Formatter](https://github.com/callumlocke/json-formatter)** - Open-source extension that formats raw JSON responses into clean collapsible trees. ([Source](https://github.com/callumlocke/json-formatter))
