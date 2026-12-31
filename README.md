@@ -58,6 +58,7 @@ Also using Firefox or Safari? Check out our sister lists:
 
 - **[Dark Reader](https://darkreader.org/)** - Open-source dark mode for every website with brightness, contrast, and per-site controls. ([Source](https://github.com/darkreader/darkreader))
 - **[Obsidian Web Clipper](https://obsidian.md/clipper)** - Official open-source web clipper to highlight and save articles as Markdown directly into Obsidian. ([Source](https://github.com/obsidianmd/obsidian-clipper))
+- **[RFP Disqualifier Check](https://deep-velocity.github.io/rfp-disqualifier-extension/)** - Scans highlighted text or a full bid page locally for requirements such as mandatory site visits and bid bonds. ([Source](https://github.com/deep-velocity/rfp-disqualifier-extension))
 - **[SingleFile](https://github.com/gildas-lormeau/SingleFile)** - Saves a complete web page (with images, CSS, and fonts) into a single self-contained HTML file. ([Source](https://github.com/gildas-lormeau/SingleFile))
 - **[Surfingkeys](https://github.com/brookhong/Surfingkeys)** - Expand your browser with keyboard shortcuts and custom JavaScript mappings. ([Source](https://github.com/brookhong/Surfingkeys))
 - **[Tabliss](https://tabliss.io/)** - Lightweight, customizable, privacy-friendly New Tab page. ([Source](https://github.com/joelshepherd/tabliss))
